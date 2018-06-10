@@ -1,0 +1,1 @@
+Hello there!. This Version 1, is made on my free time. That's right I love to code as a Hobbie. This software is intended to help a cousin live, by giving a tool to Create/Manage Resources, adding Prices to them, and creating "Reports" or just values on a table :D.
